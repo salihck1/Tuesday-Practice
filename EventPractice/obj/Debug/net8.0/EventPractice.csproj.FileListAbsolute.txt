@@ -1,0 +1,15 @@
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\bin\Debug\net8.0\EventPractice.exe
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\bin\Debug\net8.0\EventPractice.deps.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\bin\Debug\net8.0\EventPractice.runtimeconfig.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\bin\Debug\net8.0\EventPractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\bin\Debug\net8.0\EventPractice.pdb
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.AssemblyInfoInputs.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.AssemblyInfo.cs
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.csproj.CoreCompileInputs.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.sourcelink.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\refint\EventPractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.pdb
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\EventPractice.genruntimeconfig.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\EventPractice\obj\Debug\net8.0\ref\EventPractice.dll

@@ -1,0 +1,15 @@
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\bin\Debug\net8.0\DelegatePractice.exe
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\bin\Debug\net8.0\DelegatePractice.deps.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\bin\Debug\net8.0\DelegatePractice.runtimeconfig.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\bin\Debug\net8.0\DelegatePractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\bin\Debug\net8.0\DelegatePractice.pdb
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.AssemblyInfoInputs.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.AssemblyInfo.cs
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.csproj.CoreCompileInputs.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.sourcelink.json
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\refint\DelegatePractice.dll
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.pdb
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\DelegatePractice.genruntimeconfig.cache
+C:\Users\moham\OneDrive\Document\evaluation week\TuesdayPractice\DelegatePractice\obj\Debug\net8.0\ref\DelegatePractice.dll
